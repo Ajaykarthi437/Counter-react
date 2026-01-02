@@ -1,0 +1,118 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #1f2933;
+}
+
+/* Main Container */
+.counter-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+/* Card Layout */
+.counter-card {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 420px;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* Title */
+.counter-title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #111827;
+}
+
+/* Counter Value */
+.counter-value {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin: 20px 0;
+  color: #2563eb;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+/* Animation on update */
+.counter-value.animate {
+  transform: scale(1.1);
+}
+
+/* Warning Message */
+.warning {
+  font-size: 0.9rem;
+  color: #dc2626;
+  margin-bottom: 16px;
+}
+
+/* Button Group */
+.button-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* Buttons */
+button {
+  flex: 1;
+  padding: 12px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+/* Button Variants */
+.btn-decrement {
+  background-color: #e5e7eb;
+  color: #111827;
+}
+
+.btn-reset {
+  background-color: #f59e0b;
+  color: #ffffff;
+}
+
+.btn-increment {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+/* Hover Effects */
+button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+/* Disabled Button */
+button:disabled {
+  background-color: #d1d5db;
+  cursor: not-allowed;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .counter-card {
+    padding: 24px;
+  }
+
+  .counter-value {
+    font-size: 3rem;
+  }
+}
